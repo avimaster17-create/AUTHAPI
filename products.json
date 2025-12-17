@@ -1,0 +1,63 @@
+[
+    {
+      "name": "iphone",
+      "price": 154,
+      "featured": true,
+      "company": "apple"
+    },
+    {
+      "name": "iphone 10",
+      "price": 1154,
+      "featured": true,
+      "company": "apple"
+    },
+    {
+      "name": "watch",
+      "price": 204,
+      "featured": false,
+      "company": "apple"
+    },
+    {
+      "name": "galaxy s22",
+      "price": 899,
+      "featured": true,
+      "company": "samsung"
+    },
+    {
+      "name": "galaxy watch",
+      "price": 299,
+      "featured": false,
+      "company": "samsung"
+    },
+    {
+      "name": "macbook air",
+      "price": 999,
+      "featured": true,
+      "company": "apple"
+    },
+    {
+      "name": "pixel 7",
+      "price": 749,
+      "featured": true,
+      "company": "google"
+    },
+    {
+      "name": "pixel buds",
+      "price": 129,
+      "featured": false,
+      "company": "google"
+    },
+    {
+      "name": "sofa",
+      "price": 450,
+      "featured": false,
+      "company": "ikea"
+    },
+    {
+      "name": "dining table",
+      "price": 799,
+      "featured": true,
+      "company": "ikea"
+    }
+  ]
+  
